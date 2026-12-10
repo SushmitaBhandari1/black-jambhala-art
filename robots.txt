@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sushmitabhandari1.github.io/black-jambhala-art/sitemap.xml
